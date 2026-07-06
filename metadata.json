@@ -1,0 +1,6 @@
+{
+  "name": "Nexora",
+  "description": "Nexora is a premium, AI-powered education platform designed to foster deep conceptual understanding. It leverages advanced Gemini models to behave like the world's best personal teacher.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
